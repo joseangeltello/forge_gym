@@ -1,0 +1,93 @@
+{
+  "cartGuest": {
+    "drawerOpen": true,
+    "items": 1,
+    "total": "$ 450.000",
+    "checkoutLabel": "Registrarme para pagar",
+    "buttonBox": {
+      "top": 797,
+      "left": 1029,
+      "width": 383
+    },
+    "toastCount": 0,
+    "toastZ": "1044"
+  },
+  "toastAutoHide": 0,
+  "guard": {
+    "drawerOpen": false,
+    "noticeVisible": true,
+    "noticeText": "Tu carrito está listo por $ 450.000. Crea una cuenta o inicia sesión para confirmar el pago.",
+    "isNearAccount": true,
+    "focused": "authNotice",
+    "cartCount": "1"
+  },
+  "register": {
+    "nav": "AR Ana",
+    "sessionPanel": true,
+    "authHidden": true,
+    "drawerOpen": true,
+    "cartAuthText": "Comprando como Ana María Rodríguez. Tu sesión está activa.",
+    "storedUsers": [
+      {
+        "email": "ana@forgegym.co",
+        "hash": "5d9c9ccbeac858da9e441dd8c3a72177a518be7518dbb4e4994ad9835441aea8",
+        "phone": "3001234567",
+        "name": "Ana María Rodríguez"
+      }
+    ],
+    "storedSession": {
+      "userId": "u-3b7abad3-eb0c-4a2b-8731-2a55055b0015"
+    }
+  },
+  "checkout": {
+    "modalOpen": true,
+    "total": "$ 450.000",
+    "user": "Ana María Rodríguez · ana@forgegym.co",
+    "payLabel": "Pagar $ 450.000",
+    "receiptItems": 1
+  },
+  "success": {
+    "successVisible": true,
+    "footerHidden": true,
+    "title": "Compra confirmada",
+    "orderId": "FRG-0QAO06N4",
+    "date": "14 de noviembre de 2026",
+    "plans": "Plan 6 meses",
+    "total": "$ 450.000",
+    "badgeHidden": true,
+    "ordersStored": 1
+  },
+  "sessionCard": {
+    "orders": 1,
+    "orderText": "Plan 6 meses 14 de noviembre de 2026 · Orden FRG-0QAO06N4 $ 450.000",
+    "name": "Ana María Rodríguez"
+  },
+  "persistence": {
+    "session": true,
+    "navHasDropdown": true,
+    "cartBadgeHidden": true,
+    "storedOrders": 1
+  },
+  "logout": {
+    "sessionPanelHidden": true,
+    "authVisible": true,
+    "navText": "Ingresar",
+    "sessionStorage": null
+  },
+  "login": {
+    "sessionPanel": true,
+    "navText": "AR Ana",
+    "loginAlertHidden": true
+  },
+  "duplicate": {
+    "emailError": "Ya existe una cuenta con este correo. Inicia sesión.",
+    "emailInvalid": true
+  },
+  "mobile": {
+    "drawerWidth": 390,
+    "viewport": 390,
+    "checkoutVisible": true,
+    "horizontalOverflow": false
+  },
+  "logs": []
+}

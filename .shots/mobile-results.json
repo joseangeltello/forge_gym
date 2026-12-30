@@ -1,0 +1,76 @@
+{
+  "header": {
+    "order": [
+      "container"
+    ],
+    "brandX": 12,
+    "actionsX": 242,
+    "togglerX": 340,
+    "overflow": false
+  },
+  "menu": {
+    "open": true,
+    "links": [
+      "La sede",
+      "Zonas",
+      "Planes",
+      "Cuenta"
+    ],
+    "withinViewport": true
+  },
+  "cart": {
+    "open": true,
+    "width": 390,
+    "total": "$ 250.000",
+    "note": "Necesitas una cuenta activa para confirmar el pago.",
+    "visibleCheckout": true
+  },
+  "guard": {
+    "drawerOpen": false,
+    "noticeVisible": true,
+    "nearAccount": true,
+    "focused": "authNotice"
+  },
+  "validation": {
+    "invalidFields": 6,
+    "firstError": "Escribe tu nombre y apellido (mínimo dos palabras)."
+  },
+  "register": {
+    "session": true,
+    "nav": "CP",
+    "cartOpen": true,
+    "cartItems": 1,
+    "users": 1
+  },
+  "checkout": {
+    "modalOpen": true,
+    "total": "$ 250.000",
+    "user": "Carlos Pérez · carlos@forgegym.co",
+    "btnVisible": true
+  },
+  "success": {
+    "visible": true,
+    "orderId": "FRG-0PA9EC4P",
+    "total": "$ 250.000",
+    "orders": 1,
+    "cartBadgeHidden": true
+  },
+  "session": {
+    "ordersShown": 1,
+    "text": "Plan 3 meses 14 de noviembre de 2026 · Orden FRG-0PA9EC4P $ 250.000",
+    "horizontalOverflow": false
+  },
+  "multi": {
+    "items": 2,
+    "total": "$ 1.250.000"
+  },
+  "remove": {
+    "items": 1,
+    "total": "$ 800.000"
+  },
+  "wrongLogin": {
+    "alertVisible": true,
+    "session": false
+  },
+  "logs": []
+}

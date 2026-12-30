@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Forge Gym · Forja tu mejor versión | Bogotá</title>
+  <meta name="description" content="Forge Gym: una sede en Bogotá con musculación, cardio, zona funcional, clases grupales y zona húmeda con sauna y baño turco. Planes de 3, 6 y 12 meses.">
+  <meta name="theme-color" content="#0a0b0c">
+  <meta property="og:title" content="Forge Gym · Forja tu mejor versión">
+  <meta property="og:description" content="Cinco zonas, una sola sede en Bogotá y planes claros de 3, 6 y 12 meses.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="#inicio" aria-label="Forge Gym, ir al inicio">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span class="brand-type">Forge<span class="brand-gym">Gym</span></span>
+        </a>
+
+        <div class="header-actions">
+          <button class="cart-btn" id="cartToggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-controls="cartDrawer" aria-label="Abrir carrito de compras">
+            <i class="bi bi-bag" aria-hidden="true"></i>
+            <span class="cart-count" id="cartCount" hidden>0</span>
+          </button>
+          <div id="navAccount">
+            <a class="account-link" href="#cuenta">
+              <i class="bi bi-person" aria-hidden="true"></i>
+              <span class="d-none d-md-inline">Ingresar</span>
+            </a>
+          </div>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto me-lg-4">
+            <li class="nav-item"><a class="nav-link" href="#sede">La sede</a></li>
+            <li class="nav-item"><a class="nav-link" href="#zonas">Zonas</a></li>
+            <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cuenta">Cuenta</a></li>
+          </ul>
+          <a class="btn btn-forge btn-nav d-none d-lg-inline-flex" href="#planes">Únete ahora</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/hero.webp" width="1792" height="1024" alt="" fetchpriority="high">
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="eyebrow eyebrow-light">Bogotá <span class="dot" aria-hidden="true"></span> Sede única</span>
+          <h1 class="hero-title">
+            <span class="d-block">Forja tu</span>
+            <span class="d-block text-ember">mejor versión.</span>
+          </h1>
+          <p class="hero-lead">Musculación, cardio, funcional, clases grupales y zona húmeda. Todo en una sola sede en Bogotá, con planes de 3, 6 y 12 meses.</p>
+          <div class="hero-actions">
+            <a class="btn btn-forge btn-lg" href="#planes">Ver planes <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost btn-lg" href="#zonas">Explorar la sede</a>
+          </div>
+          <ul class="hero-meta">
+            <li><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i> 5 zonas</li>
+            <li><i class="bi bi-people" aria-hidden="true"></i> Clases grupales</li>
+            <li><i class="bi bi-droplet-half" aria-hidden="true"></i> Sauna y turco</li>
+          </ul>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#sede" aria-label="Bajar a la sección de la sede">
+        <span>Conoce más</span>
+        <i class="bi bi-arrow-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Musculación</span><span class="ticker-dot"></span>
+          <span>Cardio</span><span class="ticker-dot"></span>
+          <span>Funcional</span><span class="ticker-dot"></span>
+          <span>Clases grupales</span><span class="ticker-dot"></span>
+          <span>Sauna</span><span class="ticker-dot"></span>
+          <span>Baño turco</span><span class="ticker-dot"></span>
+        </div>
+        <div class="ticker-group">
+          <span>Musculación</span><span class="ticker-dot"></span>
+          <span>Cardio</span><span class="ticker-dot"></span>
+          <span>Funcional</span><span class="ticker-dot"></span>
+          <span>Clases grupales</span><span class="ticker-dot"></span>
+          <span>Sauna</span><span class="ticker-dot"></span>
+          <span>Baño turco</span><span class="ticker-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section-intro" id="sede">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6 reveal">
+            <span class="eyebrow">01 · La sede</span>
+            <h2 class="section-title">Una sede.<br>Todo el entrenamiento.</h2>
+            <p class="lead-muted">Forge Gym nace en Bogotá con una idea simple: entrenar en serio no necesita complicaciones. Una sede, cinco zonas y planes claros para que solo te preocupes por entrenar.</p>
+            <p class="lead-muted">Desde el peso libre hasta la recuperación en la zona húmeda, cada espacio está pensado para acompañar tu proceso.</p>
+            <ul class="check-list">
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Una sola sede en Bogotá</li>
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Cinco zonas en un mismo lugar</li>
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Planes de 3, 6 y 12 meses</li>
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Sauna y baño turco</li>
+            </ul>
+            <div class="intro-stats">
+              <div class="intro-stat"><strong>5</strong><span>Zonas</span></div>
+              <div class="intro-stat"><strong>3</strong><span>Planes</span></div>
+              <div class="intro-stat"><strong>1</strong><span>Sede</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal" style="--d:.12s">
+            <figure class="intro-media">
+              <img src="assets/img/musculacion.webp" width="1024" height="768" alt="Zona de musculación con racks, barras y mancuernas en Forge Gym" loading="lazy">
+              <figcaption class="media-badge"><i class="bi bi-geo-alt" aria-hidden="true"></i> Bogotá, Colombia</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-zones" id="zonas">
+      <div class="container">
+        <div class="section-head row g-4 align-items-end">
+          <div class="col-lg-7 reveal">
+            <span class="eyebrow">02 · Zonas</span>
+            <h2 class="section-title">Cinco zonas.<br>Una sola cuota.</h2>
+          </div>
+          <div class="col-lg-5 reveal" style="--d:.1s">
+            <p class="lead-muted mb-0">Del peso libre a la recuperación: recorre todo lo que encontrarás en nuestra sede de Bogotá.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="zone-card">
+              <div class="zone-media"><img src="assets/img/musculacion.webp" width="1024" height="768" alt="Racks y pesas libres en la zona de musculación" loading="lazy"></div>
+              <span class="zone-index">01</span>
+              <div class="zone-body">
+                <h3>Musculación</h3>
+                <p>Peso libre, racks, bancos y máquinas para construir fuerza con técnica.</p>
+                <ul class="tag-list">
+                  <li>Peso libre</li><li>Racks</li><li>Máquinas guiadas</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" style="--d:.08s">
+            <article class="zone-card">
+              <div class="zone-media"><img src="assets/img/cardio.webp" width="1024" height="768" alt="Trotadoras y elípticas en la zona cardiovascular" loading="lazy"></div>
+              <span class="zone-index">02</span>
+              <div class="zone-body">
+                <h3>Cardiovascular</h3>
+                <p>Trotadoras, elípticas y bicicletas para tu trabajo aeróbico y de resistencia.</p>
+                <ul class="tag-list">
+                  <li>Trotadoras</li><li>Elípticas</li><li>Bicicletas</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" style="--d:.16s">
+            <article class="zone-card">
+              <div class="zone-media"><img src="assets/img/funcional.webp" width="1024" height="768" alt="Zona funcional con kettlebells, cuerdas y cajones" loading="lazy"></div>
+              <span class="zone-index">03</span>
+              <div class="zone-body">
+                <h3>Funcional</h3>
+                <p>Kettlebells, cuerdas y espacio abierto para entrenar movimiento y potencia.</p>
+                <ul class="tag-list">
+                  <li>Kettlebells</li><li>Cuerdas</li><li>Peso corporal</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-6 reveal">
+            <article class="zone-card zone-card-wide">
+              <div class="zone-media"><img src="assets/img/clases.webp" width="1024" height="768" alt="Estudio de clases grupales con bicicletas y luces cálidas" loading="lazy"></div>
+              <span class="zone-index">04</span>
+              <div class="zone-body">
+                <h3>Clases grupales</h3>
+                <p>Sesiones dirigidas para entrenar en grupo, subir la energía y no soltar el ritmo.</p>
+                <ul class="tag-list">
+                  <li>Sesiones dirigidas</li><li>Entreno en grupo</li><li>Energía</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-6 reveal" style="--d:.08s">
+            <article class="zone-card zone-card-wide">
+              <div class="zone-media"><img src="assets/img/humeda.webp" width="1024" height="768" alt="Zona húmeda con sauna de madera y baño turco" loading="lazy"></div>
+              <span class="zone-index">05</span>
+              <div class="zone-body">
+                <h3>Zona húmeda</h3>
+                <p>Sauna y baño turco para bajar pulsaciones, relajar la musculatura y cerrar el entrenamiento.</p>
+                <ul class="tag-list">
+                  <li>Sauna</li><li>Baño turco</li><li>Recuperación</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-method" aria-labelledby="methodTitle">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-4 reveal">
+            <span class="eyebrow">Así funciona</span>
+            <h2 class="section-title section-title-sm" id="methodTitle">Simple.<br>Directo.<br>Sin excusas.</h2>
+          </div>
+          <div class="col-lg-8">
+            <div class="row g-4">
+              <div class="col-md-4 reveal">
+                <div class="method-item">
+                  <span class="method-num">01</span>
+                  <h3>Elige tu plazo</h3>
+                  <p>3, 6 o 12 meses. Un solo pago y acceso durante todo el periodo.</p>
+                </div>
+              </div>
+              <div class="col-md-4 reveal" style="--d:.08s">
+                <div class="method-item">
+                  <span class="method-num">02</span>
+                  <h3>Entrena completo</h3>
+                  <p>Musculación, cardio, funcional, clases grupales y zona húmeda en una sola sede.</p>
+                </div>
+              </div>
+              <div class="col-md-4 reveal" style="--d:.16s">
+                <div class="method-item">
+                  <span class="method-num">03</span>
+                  <h3>Recupérate y vuelve</h3>
+                  <p>Cierra cada sesión con sauna o baño turco y regresa con todo al día siguiente.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-plans" id="planes">
+      <div class="container">
+        <div class="section-head text-center mx-auto reveal">
+          <span class="eyebrow eyebrow-center">03 · Membresías</span>
+          <h2 class="section-title">Elige cuánto tiempo<br>quieres forjar.</h2>
+          <p class="lead-muted mx-auto">Un solo pago por todo el periodo. Elige el plan que mejor se ajuste a tu ritmo y entrena en todas las zonas de la sede.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center align-items-stretch">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="plan-card" data-plan-card data-plan="p3" data-months="3" data-price="250000" data-name="Plan 3 meses">
+              <header class="plan-head">
+                <span class="plan-eyebrow">Membresía</span>
+                <h3>3 meses</h3>
+                <p>Para empezar tu rutina.</p>
+              </header>
+              <div class="plan-price">
+                <span class="plan-currency">$</span><span class="plan-amount">250.000</span><span class="plan-cop">COP</span>
+              </div>
+              <p class="plan-monthly">≈ $83.333 / mes</p>
+              <p class="plan-saving">Acceso por 3 meses</p>
+              <ul class="plan-features">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Acceso a la sede por 3 meses</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Musculación y zona cardiovascular</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Zona funcional y clases grupales</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Sauna y baño turco</li>
+              </ul>
+              <button class="btn btn-plan" type="button" data-add-plan>
+                Comprar plan <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <p class="plan-footnote">Pago único · Precio en COP</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" style="--d:.08s">
+            <article class="plan-card is-featured" data-plan-card data-plan="p6" data-months="6" data-price="450000" data-name="Plan 6 meses">
+              <span class="plan-badge">Recomendado</span>
+              <header class="plan-head">
+                <span class="plan-eyebrow">Membresía</span>
+                <h3>6 meses</h3>
+                <p>Para afianzar el hábito.</p>
+              </header>
+              <div class="plan-price">
+                <span class="plan-currency">$</span><span class="plan-amount">450.000</span><span class="plan-cop">COP</span>
+              </div>
+              <p class="plan-monthly">≈ $75.000 / mes</p>
+              <p class="plan-saving"><i class="bi bi-graph-down-arrow" aria-hidden="true"></i> Ahorras 10% frente al plan de 3 meses</p>
+              <ul class="plan-features">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Acceso a la sede por 6 meses</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Musculación y zona cardiovascular</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Zona funcional y clases grupales</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Sauna y baño turco</li>
+              </ul>
+              <button class="btn btn-plan btn-plan-featured" type="button" data-add-plan>
+                Comprar plan <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <p class="plan-footnote">Pago único · Precio en COP</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" style="--d:.16s">
+            <article class="plan-card" data-plan-card data-plan="p12" data-months="12" data-price="800000" data-name="Plan 12 meses">
+              <span class="plan-badge plan-badge-alt">Mejor precio</span>
+              <header class="plan-head">
+                <span class="plan-eyebrow">Membresía</span>
+                <h3>12 meses</h3>
+                <p>Para transformarte por completo.</p>
+              </header>
+              <div class="plan-price">
+                <span class="plan-currency">$</span><span class="plan-amount">800.000</span><span class="plan-cop">COP</span>
+              </div>
+              <p class="plan-monthly">≈ $66.667 / mes</p>
+              <p class="plan-saving"><i class="bi bi-graph-down-arrow" aria-hidden="true"></i> Ahorras 20% frente al plan de 3 meses</p>
+              <ul class="plan-features">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Acceso a la sede por 12 meses</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Musculación y zona cardiovascular</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Zona funcional y clases grupales</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Sauna y baño turco</li>
+              </ul>
+              <button class="btn btn-plan" type="button" data-add-plan>
+                Comprar plan <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <p class="plan-footnote">Pago único · Precio en COP</p>
+            </article>
+          </div>
+        </div>
+
+        <p class="plans-note reveal">Todos los planes incluyen acceso a las cinco zonas de la sede. Precios en pesos colombianos (COP).</p>
+      </div>
+    </section>
+
+    <section class="section section-account" id="cuenta">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-5 reveal">
+            <span class="eyebrow">04 · Tu cuenta</span>
+            <h2 class="section-title">Tu acceso<br>empieza aquí.</h2>
+            <p class="lead-muted">Crea tu cuenta para comprar tu plan y confirmar tu membresía. Tus datos quedan asociados a tu compra y puedes consultarla cuando quieras.</p>
+            <ul class="check-list">
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Compra y confirma tu plan en línea</li>
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Consulta tus compras desde tu cuenta</li>
+              <li><i class="bi bi-check2" aria-hidden="true"></i> Mantén tu sesión activa en este dispositivo</li>
+            </ul>
+            <div class="account-aside-note">
+              <i class="bi bi-lock" aria-hidden="true"></i>
+              <p>Para confirmar el pago de tu plan necesitas una cuenta registrada y una sesión activa.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal" style="--d:.1s">
+            <div class="auth-shell">
+              <div class="auth-card" id="authCard">
+                <div id="authNotice" class="auth-alert" role="status" tabindex="-1" hidden></div>
+
+                <div class="auth-tabs" role="tablist" aria-label="Crear cuenta o iniciar sesión">
+                  <button class="auth-tab active" id="tabRegisterBtn" type="button" role="tab" aria-selected="true" aria-controls="paneRegister" data-bs-toggle="pill" data-bs-target="#paneRegister">Crear cuenta</button>
+                  <button class="auth-tab" id="tabLoginBtn" type="button" role="tab" aria-selected="false" aria-controls="paneLogin" data-bs-toggle="pill" data-bs-target="#paneLogin" tabindex="-1">Iniciar sesión</button>
+                </div>
+
+                <div class="tab-content">
+                  <div class="tab-pane fade show active" id="paneRegister" role="tabpanel" aria-labelledby="tabRegisterBtn" tabindex="0">
+                    <div id="registerAlert" class="auth-alert is-error" role="alert" hidden></div>
+                    <form id="registerForm" novalidate>
+                      <div class="row g-3">
+                        <div class="col-12">
+                          <div class="field">
+                            <label class="form-label" for="regName">Nombre completo</label>
+                            <input class="form-control" id="regName" name="name" type="text" autocomplete="name" placeholder="Ej. Ana María Rodríguez" maxlength="80" required>
+                            <div class="invalid-feedback"></div>
+                          </div>
+                        </div>
+                        <div class="col-md-6">
+                          <div class="field">
+                            <label class="form-label" for="regEmail">Correo electrónico</label>
+                            <input class="form-control" id="regEmail" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" maxlength="120" required>
+                            <div class="invalid-feedback"></div>
+                          </div>
+                        </div>
+                        <div class="col-md-6">
+                          <div class="field">
+                            <label class="form-label" for="regPhone">Celular</label>
+                            <input class="form-control" id="regPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" maxlength="20" required>
+                            <div class="invalid-feedback"></div>
+                          </div>
+                        </div>
+                        <div class="col-md-6">
+                          <div class="field">
+                            <label class="form-label" for="regPassword">Contraseña</label>
+                            <div class="password-wrap">
+                              <input class="form-control" id="regPassword" name="password" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" minlength="8" maxlength="72" required aria-describedby="regPasswordHint">
+                              <button class="pw-toggle" type="button" data-pw-toggle="regPassword" aria-label="Mostrar contraseña" aria-controls="regPassword"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                            </div>
+                            <div class="field-hint" id="regPasswordHint">Al menos una letra y un número.</div>
+                            <div class="invalid-feedback"></div>
+                          </div>
+                        </div>
+                        <div class="col-md-6">
+                          <div class="field">
+                            <label class="form-label" for="regPasswordConfirm">Confirmar contraseña</label>
+                            <div class="password-wrap">
+                              <input class="form-control" id="regPasswordConfirm" name="passwordConfirm" type="password" autocomplete="new-password" placeholder="Repite tu contraseña" maxlength="72" required>
+                              <button class="pw-toggle" type="button" data-pw-toggle="regPasswordConfirm" aria-label="Mostrar contraseña" aria-controls="regPasswordConfirm"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                            </div>
+                            <div class="invalid-feedback"></div>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <div class="field">
+                            <div class="form-check">
+                              <input class="form-check-input" type="checkbox" id="regTerms" name="terms" required>
+                              <label class="form-check-label" for="regTerms">Acepto los <a class="link-ember" href="#" aria-label="Términos y condiciones (enlace de ejemplo)">términos y condiciones</a> y la <a class="link-ember" href="#" aria-label="Política de tratamiento de datos (enlace de ejemplo)">política de tratamiento de datos</a>.</label>
+                            </div>
+                            <div class="invalid-feedback"></div>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <button class="btn btn-forge w-100 btn-auth" type="submit" id="registerSubmit">Crear mi cuenta <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+
+                  <div class="tab-pane fade" id="paneLogin" role="tabpanel" aria-labelledby="tabLoginBtn" tabindex="0">
+                    <div id="loginAlert" class="auth-alert is-error" role="alert" hidden></div>
+                    <form id="loginForm" novalidate>
+                      <div class="field">
+                        <label class="form-label" for="loginEmail">Correo electrónico</label>
+                        <input class="form-control" id="loginEmail" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" maxlength="120" required>
+                        <div class="invalid-feedback"></div>
+                      </div>
+                      <div class="field">
+                        <label class="form-label" for="loginPassword">Contraseña</label>
+                        <div class="password-wrap">
+                          <input class="form-control" id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Tu contraseña" maxlength="72" required>
+                          <button class="pw-toggle" type="button" data-pw-toggle="loginPassword" aria-label="Mostrar contraseña" aria-controls="loginPassword"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                        </div>
+                        <div class="invalid-feedback"></div>
+                      </div>
+                      <button class="btn btn-forge w-100 btn-auth" type="submit" id="loginSubmit">Iniciar sesión <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                      <p class="auth-switch">¿Aún no tienes cuenta? <button type="button" class="link-btn" data-switch-tab="register">Crea una aquí</button></p>
+                    </form>
+                  </div>
+                </div>
+              </div>
+
+              <div class="session-panel" id="sessionPanel" hidden></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cta" aria-labelledby="ctaTitle">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-content">
+            <span class="eyebrow">Sede única en Bogotá</span>
+            <h2 class="section-title" id="ctaTitle">Una sede.<br>Cero excusas.</h2>
+            <p class="lead-muted">Ven a conocer Forge Gym y elige el plan que mejor se ajuste a tu ritmo. Nos vemos en la sede.</p>
+            <div class="hero-actions">
+              <a class="btn btn-forge" href="#planes">Elegir mi plan</a>
+              <a class="btn btn-ghost" href="#cuenta">Crear mi cuenta</a>
+            </div>
+          </div>
+          <ul class="cta-contact">
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Bogotá, Colombia</li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:contacto@forgegym.co">contacto@forgegym.co</a></li>
+            <li><i class="bi bi-pin-map" aria-hidden="true"></i> Una sola sede</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-5">
+          <a class="navbar-brand footer-brand" href="#inicio" aria-label="Forge Gym, ir al inicio">
+            <span class="brand-mark" aria-hidden="true">F</span>
+            <span class="brand-type">Forge<span class="brand-gym">Gym</span></span>
+          </a>
+          <p class="footer-tagline">Forja tu mejor versión. Entrenamiento, constancia y recuperación en una sola sede en Bogotá.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Forge Gym en Instagram (enlace de ejemplo)"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Forge Gym en Facebook (enlace de ejemplo)"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Forge Gym en TikTok (enlace de ejemplo)"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-title">Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="#sede">La sede</a></li>
+            <li><a href="#zonas">Zonas</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#cuenta">Mi cuenta</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-title">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#">Términos y condiciones</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Tratamiento de datos</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="footer-title">Contacto</h3>
+          <ul class="footer-links footer-contact">
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Bogotá D.C., Colombia</li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:contacto@forgegym.co">contacto@forgegym.co</a></li>
+            <li><i class="bi bi-pin-map" aria-hidden="true"></i> Sede única</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Forge Gym. Todos los derechos reservados.</p>
+        <p>Hecho en Bogotá · Precios en COP</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Carrito -->
+  <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+    <div class="offcanvas-header">
+      <div>
+        <span class="eyebrow">Tu selección</span>
+        <h2 class="cart-title" id="cartDrawerLabel">Carrito <span id="cartDrawerCount"></span></h2>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-empty" id="cartEmpty">
+        <div class="empty-icon"><i class="bi bi-bag" aria-hidden="true"></i></div>
+        <h3>Tu carrito está vacío</h3>
+        <p>Elige un plan para empezar a entrenar.</p>
+        <a href="#planes" class="btn btn-ghost" data-bs-dismiss="offcanvas">Ver planes</a>
+      </div>
+      <div class="cart-footer" id="cartFooter" hidden>
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <div class="cart-auth" id="cartAuthNote"></div>
+        <button class="btn btn-forge w-100" type="button" id="checkoutBtn">Confirmar pago</button>
+        <p class="cart-small">Pago único por el periodo del plan. Precios en COP.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de pago -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="checkoutTitle">Confirmar pago</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div id="checkoutSummaryView">
+            <p class="modal-kicker">Resumen de compra</p>
+            <ul class="checkout-list" id="checkoutItems"></ul>
+            <div class="checkout-total">
+              <span>Total a pagar</span>
+              <strong id="checkoutTotal">$0</strong>
+            </div>
+            <div class="checkout-user">
+              <i class="bi bi-person-circle" aria-hidden="true"></i>
+              <div>
+                <span>Comprando como</span>
+                <strong id="checkoutUser"></strong>
+              </div>
+            </div>
+            <p class="checkout-demo"><i class="bi bi-info-circle" aria-hidden="true"></i> Entorno de demostración: no se realizará ningún cobro real.</p>
+          </div>
+
+          <div id="checkoutSuccessView" hidden>
+            <div class="checkout-success">
+              <div class="success-icon"><i class="bi bi-check2" aria-hidden="true"></i></div>
+              <p class="modal-kicker">Pago confirmado</p>
+              <h3>Tu compra está confirmada.</h3>
+              <p class="success-sub">Registramos tu membresía en tu cuenta. Te esperamos en la sede.</p>
+              <dl class="success-meta">
+                <div><dt>Orden</dt><dd id="successOrderId">—</dd></div>
+                <div><dt>Fecha</dt><dd id="successDate">—</dd></div>
+                <div><dt>Plan</dt><dd id="successItems">—</dd></div>
+                <div><dt>Total</dt><dd id="successTotal">—</dd></div>
+              </dl>
+              <div class="modal-actions">
+                <button type="button" class="btn btn-forge" id="successAccountBtn">Ver mi cuenta</button>
+                <button type="button" class="btn btn-ghost" data-bs-dismiss="modal">Cerrar</button>
+              </div>
+              <p class="checkout-demo">Puedes consultar esta compra en la sección Mi cuenta.</p>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer" id="checkoutFooter">
+          <button type="button" class="btn btn-ghost" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" class="btn btn-forge" id="payBtn">Pagar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
